@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ajay-bhojani/Gitometry-Project/actions/workflows/docs.yml"><img src="https://github.com/ajay-bhojani/Gitometry-Project/actions/workflows/docs.yml/badge.svg" alt="Public documentation checks"></a>
+  <a href="https://github.com/ajay-bhojani/Gitometry-Project/actions/workflows/docs.yml"><img src="https://github.com/ajay-bhojani/Gitometry-Project/actions/workflows/docs.yml/badge.svg?branch=main" alt="Public documentation checks"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Next.js-15-black?logo=next.js" alt="Next.js 15">
   <img src="https://img.shields.io/badge/React-19-149eca?logo=react" alt="React 19">

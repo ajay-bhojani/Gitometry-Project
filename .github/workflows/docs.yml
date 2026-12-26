@@ -1,0 +1,70 @@
+name: Public documentation checks
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate public documentation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Check required documentation files
+        shell: bash
+        run: |
+          set -euo pipefail
+          files=(
+            README.md
+            DEMOS.md
+            CONTRIBUTING.md
+            CODE_OF_CONDUCT.md
+            SECURITY.md
+            CHANGELOG.md
+            docs/API.md
+            docs/INTEGRATION.md
+            docs/PARAMETERS.md
+            docs/ERRORS.md
+            docs/RATE-LIMITS.md
+            docs/FAQ.md
+            examples/README.md
+            public/gitometry-readme-banner.svg
+          )
+          for file in "${files[@]}"; do
+            if [[ ! -s "$file" ]]; then
+              echo "::error file=$file::Required file is missing or empty"
+              exit 1
+            fi
+            echo "✓ $file"
+          done
+
+      - name: Validate SVG assets
+        shell: bash
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          for path in sorted(Path("public").rglob("*.svg")):
+              ET.parse(path)
+              print(f"✓ Valid SVG: {path}")
+          PY
+
+      - name: Check whitespace errors
+        run: git diff --check

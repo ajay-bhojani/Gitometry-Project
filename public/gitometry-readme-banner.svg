@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Gitometry — Measure your code. Understand your impact.</title>
+  <desc id="desc">Gitometry developer analytics banner with an original rising chart mark, contribution insights and profile visuals.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8faff"/><stop offset="1" stop-color="#eef1ff"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#5145ed"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#aeb8d7" stroke-opacity=".22"/></pattern>
+  </defs>
+  <rect width="1600" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="420" rx="28" fill="url(#grid)"/>
+  <circle cx="1400" cy="70" r="270" fill="#5145ed" opacity=".045"/>
+  <circle cx="1390" cy="75" r="190" fill="none" stroke="#5145ed" stroke-opacity=".09" stroke-width="2"/>
+  <g transform="translate(112 105) scale(1.25)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 132V91a8 8 0 0 1 8-8h12v49zm31 0V61a8 8 0 0 1 8-8h12v79zm31 0V76a8 8 0 0 1 8-8h12v64z" fill="#071b53" stroke="none"/>
+    <path d="M13 139h104" stroke="#071b53" stroke-width="7"/>
+    <path d="M40 126C91 119 120 82 121 45" stroke="url(#accent)" stroke-width="7"/>
+    <path d="M91 29h15v15" stroke="#5145ed" stroke-width="7"/>
+  </g>
+  <text x="330" y="190" fill="#071b53" font-family="Inter,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-5">Gitometry</text>
+  <text x="338" y="250" fill="#5145ed" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="5">GITHUB ACTIVITY, WITH CONTEXT</text>
+  <text x="338" y="310" fill="#46536f" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="500">Measure your code. Understand your impact.</text>
+  <g fill="#46536f" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="1">
+    <text x="338" y="365">CONTRIBUTION INSIGHTS</text><circle cx="594" cy="358" r="4" fill="#8b5cf6"/>
+    <text x="614" y="365">REPOSITORY ANALYTICS</text><circle cx="865" cy="358" r="4" fill="#8b5cf6"/>
+    <text x="885" y="365">PROFILE VISUALS</text>
+  </g>
+</svg>

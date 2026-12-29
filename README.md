@@ -27,6 +27,13 @@
 
 ---
 
+> [!WARNING]
+> **Work in Progress — Active Development**
+>
+> Gitometry is currently under active development. The project is not yet fully optimized, and some features, interfaces, and functionalities may be incomplete, subject to changes, or occasionally experience unexpected issues. Performance, responsiveness, and overall user experience are still being refined.
+>
+> Please consider this an evolving project rather than a fully polished or production-ready release. Your feedback, suggestions, and bug reports are welcome and appreciated.
+
 ## Overview
 
 Gitometry turns public GitHub activity into useful context. It brings profile metrics, contribution patterns, repository signals and shareable visuals into one responsive workspace.

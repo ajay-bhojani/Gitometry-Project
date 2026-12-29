@@ -110,6 +110,17 @@ The hosted application is the primary way to experience the product:
 - **Live demo:** [gitometry.vercel.app/demo](https://gitometry.vercel.app/demo)
 - **Card gallery:** [gitometry.vercel.app/cards](https://gitometry.vercel.app/cards)
 
+
+## Brand assets
+
+The README banner and theme-specific logo files are maintained in `public/` and synced with the current hosted Gitometry brand:
+
+- [README banner (1600 × 420)](./public/gitometry-readme-banner.svg)
+- [Light-mode logo](./public/logo-white-mode.svg)
+- [Dark-mode logo](./public/logo-dark-mode.svg)
+
+Use the light-mode logo on light surfaces and the dark-mode logo on dark surfaces. Keep the original SVG files intact when reusing the brand assets.
+
 ## Screenshots
 
 This repository does not currently include verified, up-to-date production screenshots. We do not use fabricated or temporary images as product screenshots. See the [screenshots directory guide](./public/screenshots/README.md) for adding verified assets; in the meantime, visit the [live application](https://gitometry.vercel.app).

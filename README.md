@@ -58,7 +58,7 @@ Data availability depends on GitHub API coverage, rate limits, permissions and t
 
 | Route | Purpose |
 | --- | --- |
-| [/] (https://gitometry.vercel.app/) | Product overview and GitHub username lookup |
+| [Home](https://gitometry.vercel.app/) | Product overview and GitHub username lookup |
 | [/demo](https://gitometry.vercel.app/demo) | Live profile and card demo |
 | [/analytics](https://gitometry.vercel.app/analytics) | Profile analytics and contribution history |
 | [/history](https://gitometry.vercel.app/history) | Redirects to the unified analytics experience |
